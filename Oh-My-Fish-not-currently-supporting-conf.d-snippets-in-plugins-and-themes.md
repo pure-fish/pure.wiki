@@ -1,4 +1,4 @@
-Due to Oh My Fish not currently supporting `conf.d` snippets in plugins and themes (oh-my-fish/oh-my-fish#646),
+Due to Oh My Fish not currently supporting `conf.d` snippets in plugins and themes ([oh-my-fish/oh-my-fish#646](https://github.com/oh-my-fish/oh-my-fish/issues/646)),
 an additional step to add the snippets to fish's `conf.d` is needed to have the prompt work correctly.
 
 ```fish
