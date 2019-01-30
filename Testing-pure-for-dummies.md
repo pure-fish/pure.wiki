@@ -1,32 +1,43 @@
 ### Design Principles 
 
-Tests are run in a Docker image based on the one from  [`oh-my-fish`](https://github.com/oh-my-fish/docker files), where we specify the fish version to use. 
-Then, we install 'fishtape' and run the tests suite with it. For details refer to [tools/pure-on-fish.Dockerfile](https://github.com/rafaelrinaldi/pure/blob/master/tools/pure-on-fish.Dockerfile) 
+Tests are run in a Docker image, based on the [`oh-my-fish`](https://github.com/oh-my-fish/dockerfiles/) one.
 
-### Requirements 
+For technical details refer to [tools/pure-on-fish.Dockerfile](https://github.com/rafaelrinaldi/pure/blob/master/tools/pure-on-fish.Dockerfile).
 
-* `fishtape` ;
-* `Docker`. 
+#### Requirements
+
+* [`fishtape`](https://github.com/fisherman/fishtape): test runner for `fish` ;
+* [`docker`](https://docs.docker.com/install/): container solution.
 
 #### Why docker? 
 
-This allow us to run tests against multiple versions as well a easily debug for specific version. 
-We do not recommend to run tests outside of the container as it will conflict with your `pure` configuration. 
+In order to:
+* prevent pollution of user's environment who run tests ;
+* have identical context between developer and continuous integration environments ;
+* work against multiple `fish` versions ;
+* provide a way to reproduce bug in a controlled environment ;
+* quickly debug for a given version.
 
 ### Usage
 
-You can also use the container locally thanks to the [makefile](https://github.com/rafaelrinaldi/pure/blob/master/makefile). 
+* Running tests outside of the container is possible but will temper with your `pure` configuration. Instead, **use our [makefile](https://github.com/rafaelrinaldi/pure/blob/master/makefile)**.
+* For each action you can specify a [supported `fish` version](https://hub.docker.com/r/ohmyfish/fish/tags) using `FISH_VERSION` variable.
+* Live usage are available in our [_.travis.yml_](https://github.com/rafaelrinaldi/pure/blob/master/.travis.yml).
 
-##### Build
+#### **Build** `pure`
 
-First build the required image
+Build against a specific `fish` version:
 
-    make build-on-pure FISH_VERSION=2.7.1
+    make build-pure-on FISH_VERSION=3.0.0
 
-##### Test
+#### **Test** `pure`
 
-    make test-on-pure FISH_VERSION=2.7.1
+Run tests against a specific `fish` version you already built (_cf._ above section):
 
-You can have a look at the [.travis.yml](https://github.com/rafaelrinaldi/pure/blob/master/.travis.yml) to see how you can specify a fish version
+    make test-pure-on FISH_VERSION=3.0.0
 
-The strategy was to test every file/method we have
+#### **Develop** `pure`
+
+Create a container with source directory mounted:
+
+    make dev-pure-on FISH_VERSION=3.0.0
