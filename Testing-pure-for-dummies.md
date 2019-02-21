@@ -6,16 +6,16 @@ For technical details refer to [tools/pure-on-fish.Dockerfile](https://github.co
 
 #### Requirements
 
-* [`fishtape`](https://github.com/fisherman/fishtape): test runner for `fish` ;
-* [`docker`](https://docs.docker.com/install/): container solution.
+* [`fishtape`](https://github.com/jorgebucaran/fishtape): TAP-based test runner for `fish`
+* [`docker`](https://docs.docker.com/install/): container solution
 
 #### Why docker? 
 
-In order to:
+To:
 * prevent pollution of user's environment who run tests ;
-* have identical context between developer and continuous integration environments ;
+* have identical context between the developer and continuous integration environments ;
 * work against multiple `fish` versions ;
-* provide a way to reproduce bug in a controlled environment ;
+* provide a way to reproduce the bug in a controlled environment ;
 * quickly debug for a given version.
 
 ### Usage
