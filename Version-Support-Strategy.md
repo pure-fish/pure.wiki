@@ -1,0 +1,6 @@
+[We decided](https://github.com/rafaelrinaldi/pure/issues/123) to restrict our support to the **current major `Fish` version only** (currently `3.x`) as it's avaible to plenty of old Ubuntu releases thanks to the [official `Fish` PPA](https://launchpad.net/~fish-shell/+archive/ubuntu/release-3). 
+
+As of November 2020, we should:
+* :x:  drop support for ~`2.5`~, ~`2.6`~  and ~`2.7.1`~ officially
+* :heavy_check_mark: set lowest supported version to `3.0.0`
+* :tada: introduce support for `3.1.0` and above
