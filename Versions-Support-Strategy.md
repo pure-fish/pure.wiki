@@ -4,3 +4,5 @@ As of November 2020, we should:
 * :x:  drop support for ~`2.5`~, ~`2.6`~  and ~`2.7.1`~ officially
 * :heavy_check_mark: set lowest supported version to `3.0.0`
 * :tada: introduce support for `3.1.0` and above
+
+In order to **reduce our energy footprint** we will test only the [versions provided by the official PPA](https://launchpad.net/~fish-shell/+archive/ubuntu/release-3).
