@@ -1,1 +1,0 @@
-**Deprecated**, see [Testing `pure` for dummies](https://github.com/rafaelrinaldi/pure/wiki/Testing-pure-for-dummies) instead.
