@@ -1,18 +1,18 @@
 ### Design Principles 
 
-Tests are run in a Docker image, based on the [`oh-my-fish`](https://github.com/oh-my-fish/dockerfiles/) one.
+Tests are run in a Docker image, based on the [`andreiborisov/docker-fish`][docker-image] (a fellow contributor).
 
-For technical details refer to [tools/pure-on-fish.Dockerfile](https://github.com/rafaelrinaldi/pure/blob/master/tools/pure-on-fish.Dockerfile).
+For technical details refer to [Dockerfile][Dockerfile].
 
 #### Requirements
 
-* [`fishtape`](https://github.com/jorgebucaran/fishtape): TAP-based test runner for `fish`
+* [`fishtape`][fishtape]: TAP-based test runner for `fish`
 * [`docker`](https://docs.docker.com/install/): container solution
 
 #### Why docker? 
 
 To:
-* prevent pollution of user's environment who run tests ;
+* prevent pollution of user's environment who run tests (we manipulate universal variables) ;
 * have identical context between the developer and continuous integration environments ;
 * work against multiple `fish` versions ;
 * provide a way to reproduce the bug in a controlled environment ;
@@ -20,9 +20,9 @@ To:
 
 ### Usage
 
-* Running tests outside of the container is possible but will temper with your `pure` configuration. Instead, **use our [makefile](https://github.com/rafaelrinaldi/pure/blob/master/makefile)**.
-* For each action you can specify a [supported `fish` version](https://hub.docker.com/r/ohmyfish/fish/tags) using `FISH_VERSION` variable.
-* Live usage are available in our [_.travis.yml_](https://github.com/rafaelrinaldi/pure/blob/master/.travis.yml).
+* :skull: Running tests outside the container is possible but will temper with your `pure` configuration. Instead, **use our [makefile][makefile]**.
+* For each action you can specify a [supported `fish` version][docker-image-tags] using `FISH_VERSION` variable.
+* Live usage are available in our [Github's workflows][ci-config]).
 
 #### **Build** `pure`
 
@@ -41,3 +41,10 @@ Run tests against a specific `fish` version you already built (_cf._ above secti
 Create a container with source directory mounted:
 
     make dev-pure-on FISH_VERSION=3.0.0
+
+[fishtape]: https://github.com/jorgebucaran/fishtape
+[docker-image]: https://github.com/andreiborisov/docker-fish
+[Dockerfile]: https://github.com/rafaelrinaldi/pure/blob/master/Dockerfile
+[makefile]: https://github.com/rafaelrinaldi/pure/blob/master/makefile
+[ci-config]: https://github.com/rafaelrinaldi/pure/blob/master/.github/workflows/ci.yml
+[docker-image-tags]: https://hub.docker.com/r/andreiborisov/fish/tags
