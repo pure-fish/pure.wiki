@@ -3,7 +3,7 @@
 In order to ensure the `git` prompt updates without lag, you can add [fish-async-prompt](https://github.com/acomagu/fish-async-prompt) using `fisher`:
 
 ``` console
-fisher add acomagu/fish-async-prompt
+fisher install acomagu/fish-async-prompt
 ```
 
 ... and put this in your `config.fish`:
