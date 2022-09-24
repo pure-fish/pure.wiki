@@ -1,6 +1,6 @@
 ### :rocket: Pure `v3.x`
 
-[We decided](https://github.com/rafaelrinaldi/pure/issues/123) to restrict our support to the **current major `Fish` version only** (currently `3.x`) as it's avaible to plenty of old Ubuntu releases thanks to the [official `Fish` PPA](https://launchpad.net/~fish-shell/+archive/ubuntu/release-3). 
+[We decided](https://github.com/rafaelrinaldi/pure/issues/123) to restrict our support to the **current major `Fish` version only** (currently `3.x`) as it's available to plenty of old Ubuntu releases thanks to the [official `Fish` PPA](https://launchpad.net/~fish-shell/+archive/ubuntu/release-3) and on others [distributions repositories](https://pkgs.org/search/?q=%22friendly%20interactive%20shell%22). 
 
 As of November 2020, we should:
 * :x:  drop support for ~`2.5`~, ~`2.6`~  and ~`2.7.1`~ officially ;
@@ -8,4 +8,6 @@ As of November 2020, we should:
 * :tada: introduce support for `3.1.0` and above.
 
 ### :earth_africa: Energy footprint
-In order to **reduce our energy footprint** we will test only the [versions provided by the official PPA](https://launchpad.net/~fish-shell/+archive/ubuntu/release-3).
+To **reduce our energy footprint** we will only test:
+* version available [from latest Ubuntu LTS, Debian and CentOS](https://pkgs.org/search/?q=%22friendly%20interactive%20shell%22) ;
+* [latest two versions of Fish](https://github.com/fish-shell/fish-shell/releases/).
