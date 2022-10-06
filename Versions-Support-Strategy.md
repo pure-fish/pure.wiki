@@ -8,6 +8,6 @@ As of November 2020, we should:
 * :tada: introduce support for `3.1.0` and above.
 
 ### :earth_africa: Energy footprint
-To **reduce our energy footprint** we will only test:
-* version available [from latest Ubuntu LTS, Debian and CentOS](https://pkgs.org/search/?q=%22friendly%20interactive%20shell%22) ;
+To **reduce our energy footprint**, we will only test:
+* version available [from latest Ubuntu LTS, Debian and CentOS](https://repology.org/project/fish/versions) (`latest` and `latest-1`, e.g. `3.5` to `3.4`) ;
 * [latest two versions of Fish](https://github.com/fish-shell/fish-shell/releases/).
